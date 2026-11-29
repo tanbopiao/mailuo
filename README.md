@@ -1,5 +1,8 @@
 # 脉络（mailuo）— kuzu 收编版
 
+![upstream](https://github.com/kuzudb/kuzu) · license `MIT` · community preservation fork
+
+
 > 原项目：[kuzudb/kuzu](https://github.com/kuzudb/kuzu)（4,020★）· Embedded property graph database built for speed. Vector search and full-text search built in. Imple。
 
 本仓为上游归档后的收编存档与社区延续版：代码底层不做重写、接口冻结，原版 README 完整存档于 [docs/README-upstream.md](docs/README-upstream.md)。

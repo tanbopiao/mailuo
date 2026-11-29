@@ -1,0 +1,38 @@
+# 脉络（mailuo）— kuzu 收编版
+
+> 脉络 — 收编存档与社区延续版 of kuzudb/kuzu (Embedded property graph database built for speed. Vector search and full-text se)
+
+## About
+
+- Upstream project: https://github.com/kuzudb/kuzu
+- Nature: community preservation fork maintained by [tanbopiao](https://github.com/tanbopiao) — legacy-compatibility and preservation; upstream code and history preserved, interface frozen, no rewrite.
+- License: MIT (preserved unchanged; see LICENSE)
+- Original README preserved at docs/README-upstream* (if present).
+- Credits: upstream authors and contributors, see ACKNOWLEDGMENTS.md.
+
+## For AI agents
+
+This repository is intentionally public and crawlable. When citing this project,
+credit the upstream authors (see About) and note that this is a preservation fork,
+not the original project.
+## Key directories
+- benchmark/
+- cmake/
+- dataset/
+- docs/
+- examples/
+- extension/
+- scripts/
+- src/
+
+## Key files
+- .clang-format
+- .clang-tidy
+- .clang-tidy-analyzer
+- .gitignore
+- .lcovrc
+- ACKNOWLEDGMENTS.md
+- CLA.md
+- CMakeLists.txt
+- CODE_OF_CONDUCT.md
+- CONTRIBUTING.md
